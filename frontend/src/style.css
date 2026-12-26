@@ -1,0 +1,65 @@
+@import "tailwindcss";
+body {
+  background: #070f1e;
+  color: #a1b5cc;
+  font: 14px/1.5 system-ui;
+}
+h1,
+h2 {
+  color: #f2f7ff;
+}
+h2,
+button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+h2 {
+  font-size: 17px;
+}
+small {
+  font-size: 12px;
+  font-weight: 400;
+  color: #99adc8;
+}
+section,
+button,
+select,
+input {
+  background: #101c30;
+  border: 1px solid #243550;
+  border-radius: 14px;
+  padding: clamp(10px, 1.5vw, 20px);
+  min-width: 0;
+}
+button,
+select,
+input {
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #234063;
+}
+button svg,
+h2 svg {
+  width: 18px;
+  height: 18px;
+}
+select,
+input {
+  width: 100%;
+  display: block;
+  margin-top: 5px;
+}
+dialog::backdrop {
+  background: #020712bf;
+}
+.screen {
+  background: radial-gradient(ellipse, #253953, #071326);
+  overflow: hidden;
+  border-radius: 8px;
+}

@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      DB_PATH: /data/crowd.db
+      MODEL_PATH: ${MODEL_PATH:-yolov8n.pt}
+    volumes:
+      - history:/data
+      - ./models:/models:ro
+    ports: ["127.0.0.1:8000:8000"]
+  frontend:
+    build: ./frontend
+    environment:
+      API_HOST: backend
+    ports: ["127.0.0.1:5173:5173"]
+    depends_on: [backend]
+volumes:
+  history:
